@@ -1,6 +1,6 @@
 # Type de tests
 Les tests sont décrit dans le dossier `/tests` à la racine du projet.
-Il existe deux type de tests :
+Il existe trois type de tests :
 - Des tests "assembleur-only"
 - Des tests "positive-sos"
 - Des tests "negative-sos"
