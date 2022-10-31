@@ -34,6 +34,8 @@ La structure du dossier test se présente ainsi :
 On retrouvera ainsi un dossier contenant une catégorie de test, et un sous-dossier par test.
 Par convention, un dossier `x-test-err` contient un test negative-sos.
 
+On pourra retrouver un trace de tous les tests du précédent lancement dans le fichier `tests.log`
+
 # Lancement des tests 
 ```bash
 #Lancer les tests
