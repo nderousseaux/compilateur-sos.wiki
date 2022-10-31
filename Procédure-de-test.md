@@ -41,6 +41,7 @@ test.sh
 
 #Lancer des tests spécifiques
 test.sh [test-name] [test-name] ...
+```
 
 # Créer des tests
 Pour créer un test il suffit de créer le dossier correspondant et de mettre les fichiers à l'intérieur. (`in.asm` et `out.txt` pour un test assembleur, `in.sos` et `out.txt` pour un test sos et `in-err.sos` pour un test negative-sos).
