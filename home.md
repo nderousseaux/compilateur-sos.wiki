@@ -1,1 +1,3 @@
 - [Procédure de test](Procédure de test)
+- [Ressources utiles](Ressources utiles)
+- [Test sur l'affichage](Test sur l'affichage)
